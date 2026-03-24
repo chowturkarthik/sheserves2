@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Register Kitchen - SheServes</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="auth-page" onload="initRegisterKitchenPage()">
+
+  <div class="auth-container glass large-form">
+    <h2 id="kitchenFormTitle">Register Your Kitchen</h2>
+    <p>Only providers can create one kitchen and update it later.</p>
+
+    <input type="hidden" id="kitchenId" />
+    <input type="text" id="ownerEmail" placeholder="Owner Email" readonly />
+    <input type="text" id="kitchenName" placeholder="Kitchen Name" />
+    <input type="text" id="kitchenLocation" placeholder="Location" />
+    <input type="text" id="cuisineType" placeholder="Cuisine Type" />
+    <input type="number" step="0.1" id="kitchenRating" placeholder="Rating" />
+    <input type="text" id="kitchenImage" placeholder="Image Path (Ex: images/kitchen1.jpg)" />
+
+    <button id="kitchenSubmitBtn" onclick="saveOrUpdateKitchen()" class="btn full-btn">Save Kitchen</button>
+    <button type="button" onclick="clearKitchenImage()" class="btn danger-btn full-btn">Remove Kitchen Image</button>
+    <a href="provider-dashboard.html" class="btn btn-outline full-btn">Back to Dashboard</a>
+  </div>
+
+  <footer class="site-footer">
+    <p>Developed by <strong>C H karthik</strong></p>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js"></script>
+  <script>
+    const supabaseClient = supabase.createClient(
+      "https://mgbiohdmvkesnmgvvpmx.supabase.co",
+      "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6Im1nYmlvaGRtdmtlc25tZ3Z2cG14Iiwicm9sZSI6ImFub24iLCJpYXQiOjE3NzQzNjI1MjIsImV4cCI6MjA4OTkzODUyMn0.Grbr6oGo95oLzHVaXuzaf2XzkcvVzgcu6BTZFzdifm4"
+    );
+  </script>
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>My Orders - SheServes</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="dashboard-page" onload="loadOrders()">
+
+  <header class="navbar dark-nav">
+    <div class="logo">🧾 My Orders</div>
+    <nav>
+      <a href="customer-dashboard.html">Dashboard</a>
+      <a href="provider-list.html">Providers</a>
+      <a href="orders.html">Orders</a>
+      <a href="#" onclick="logout()">Logout</a>
+    </nav>
+  </header>
+
+  <section class="dashboard-header">
+    <h1>Your Order History</h1>
+    <p>Track placed orders and view prices, quantities and status</p>
+  </section>
+
+  <section class="section-block">
+    <div id="orderList" class="order-grid"></div>
+  </section>
+
+  <footer class="site-footer">
+    <p>Developed by <strong>C H karthik</strong></p>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js"></script>
+  <script>
+    const supabaseClient = supabase.createClient(
+      "https://mgbiohdmvkesnmgvvpmx.supabase.co",
+      "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6Im1nYmlvaGRtdmtlc25tZ3Z2cG14Iiwicm9sZSI6ImFub24iLCJpYXQiOjE3NzQzNjI1MjIsImV4cCI6MjA4OTkzODUyMn0.Grbr6oGo95oLzHVaXuzaf2XzkcvVzgcu6BTZFzdifm4"
+    );
+  </script>
+  <script src="script.js"></script>
+</body>
+</html>

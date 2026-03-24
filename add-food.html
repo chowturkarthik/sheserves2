@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Add Food</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="auth-page" onload="loadMyKitchenDropdown()">
+
+  <div class="auth-container glass large-form">
+    <h2>Add Food Item</h2>
+
+    <select id="foodKitchenSelect" onchange="setKitchenNameFromDropdown()">
+      <option value="">Select Your Kitchen</option>
+    </select>
+
+    <input type="text" id="foodKitchenName" placeholder="Kitchen Name" readonly>
+    <input type="text" id="foodName" placeholder="Food Name">
+    <input type="text" id="foodCategory" placeholder="Category">
+    <input type="number" step="0.1" id="foodPrice" placeholder="Price">
+    <input type="number" step="0.1" id="foodRating" placeholder="Rating">
+    <input type="text" id="foodImage" placeholder="Image Path (Ex: images/food1.jpg)">
+    <textarea id="foodDescription" placeholder="Description"></textarea>
+
+    <button onclick="addFood()" class="btn full-btn">Add Food</button>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js"></script>
+  <script>
+    const supabaseClient = supabase.createClient(
+      "https://mgbiohdmvkesnmgvvpmx.supabase.co",
+      "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6Im1nYmlvaGRtdmtlc25tZ3Z2cG14Iiwicm9sZSI6ImFub24iLCJpYXQiOjE3NzQzNjI1MjIsImV4cCI6MjA4OTkzODUyMn0.Grbr6oGo95oLzHVaXuzaf2XzkcvVzgcu6BTZFzdifm4"
+    );
+  </script>
+  <script src="script.js"></script>
+</body>
+</html>

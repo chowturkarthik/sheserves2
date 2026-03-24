@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Login - SheServes</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="auth-page">
+
+  <div class="auth-container glass">
+    <h2>Welcome Back</h2>
+    <p>Login to continue</p>
+
+    <input type="email" id="email" placeholder="Enter email">
+    <input type="password" id="password" placeholder="Enter password">
+
+    <button onclick="login()" class="btn full-btn">Login</button>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js"></script>
+  <script>
+    const supabaseClient = supabase.createClient(
+      "https://mgbiohdmvkesnmgvvpmx.supabase.co",
+      "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6Im1nYmlvaGRtdmtlc25tZ3Z2cG14Iiwicm9sZSI6ImFub24iLCJpYXQiOjE3NzQzNjI1MjIsImV4cCI6MjA4OTkzODUyMn0.Grbr6oGo95oLzHVaXuzaf2XzkcvVzgcu6BTZFzdifm4"
+    );
+  </script>
+  <script src="script.js"></script>
+</body>
+</html>
